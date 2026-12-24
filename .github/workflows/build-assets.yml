@@ -1,0 +1,74 @@
+name: build assets
+
+# Shared hosting has no Node.js, so the compiled CSS/JS in public/build is
+# committed to the repository. This workflow rebuilds it on GitHub whenever
+# the frontend changes on main and commits the result, so nobody has to run
+# "npm run build" by hand.
+#
+# Its own commit only touches public/build, which is not in the paths below,
+# so it never triggers itself.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'resources/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.js'
+      - 'tsconfig.json'
+      - 'composer.lock'
+      - '.github/workflows/build-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+
+      # The Vite build imports Ziggy's route helper from vendor/tightenco/ziggy.
+      - name: Install Composer dependencies
+        run: composer install --no-dev --no-scripts --no-interaction --no-progress --prefer-dist
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Build assets
+        run: npm run build
+
+      - name: Commit public/build
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/build
+          if git diff --cached --quiet; then
+            echo "public/build is already up to date."
+            exit 0
+          fi
+          git commit -m "Build assets for ${GITHUB_SHA::7}"
+          # Someone may have pushed while the build ran: replay on top of it.
+          git pull --rebase origin main
+          git push origin HEAD:main

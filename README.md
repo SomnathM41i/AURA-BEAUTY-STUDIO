@@ -166,7 +166,7 @@ Later updates: push to `main`, then press **Deploy now**.
 
 To switch the page off, empty `DEPLOY_KEY`. Every action is logged to `storage/logs/deploy.log`.
 
-The server cannot build the CSS and JavaScript (`public/build` is git-ignored and shared hosting has no Node.js), so run `npm run build` locally and upload `public/build`.
+Shared hosting has no Node.js, so the compiled CSS and JavaScript in `public/build` is committed to the repository. The **build assets** GitHub Action rebuilds and commits it automatically whenever the frontend changes on `main`, so nobody has to run `npm run build` by hand. Wait for its "Build assets for …" commit (about 2 minutes) before deploying. Run `git pull` before starting new work so your copy of `public/build` stays in sync.
 
 ## Before going live
 

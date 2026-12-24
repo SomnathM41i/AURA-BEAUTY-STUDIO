@@ -23,7 +23,7 @@ export default function Gallery({ images }: { images: GalleryItem[] }) {
                 <div className="relative mx-auto grid max-w-7xl gap-10 px-5 pt-12 pb-14 md:px-8 md:pt-16 lg:grid-cols-12 lg:items-end">
                     <div className="reveal lg:col-span-7">
                         <Eyebrow>Gallery</Eyebrow>
-                        <h1 className="display mt-6 text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-[4.2rem]">
+                        <h1 className="display mt-6 text-[3.4rem] leading-[0.96] sm:text-7xl lg:text-[5.6rem]">
                             From the <Accent>chair</Accent>
                         </h1>
                         <p className="mt-6 max-w-xl text-[1.06rem] leading-relaxed text-cocoa">
@@ -85,7 +85,7 @@ export default function Gallery({ images }: { images: GalleryItem[] }) {
                 <div className="relative mt-20 overflow-hidden rounded-[2rem] bg-ink px-6 py-12 text-center text-ivory md:px-12">
                     <div className="slats absolute inset-0 opacity-25" aria-hidden />
                     <div className="relative">
-                        <p className="font-display text-3xl tracking-[0.05em] md:text-4xl">Love a look?</p>
+                        <p className="font-display text-3xl md:text-4xl">Love a look?</p>
                         <p className="mt-2 font-serif text-xl text-gold-light italic">Screenshot it and bring it to your appointment.</p>
                         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                             <Link href={route('booking.create')} className="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-8 py-4 text-sm font-medium text-ink transition hover:bg-gold-light">

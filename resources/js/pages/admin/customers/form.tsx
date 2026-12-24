@@ -30,7 +30,7 @@ export default function CustomerForm({ customer }: { customer: Customer | null }
             <form onSubmit={submit} className="mx-auto max-w-2xl space-y-5 p-4 md:p-6">
                 <PageHeader title={title} description="Only record consent the customer has actually given." />
                 <Panel>
-                    <div className="grid gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         <Field label="Full name" error={form.errors.name} className="sm:col-span-2">
                             <input className={inputClass} value={form.data.name} onChange={(e) => form.setData('name', e.target.value)} required />
                         </Field>

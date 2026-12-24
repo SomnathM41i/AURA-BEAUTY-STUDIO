@@ -14,7 +14,7 @@ export function SalonLogo({ inverted = false, compact = false }: { inverted?: bo
                 className={`rounded-full object-cover ring-1 transition duration-500 group-hover:ring-gold ${compact ? 'size-10' : 'size-11 md:size-12'} ${inverted ? 'ring-gold/50' : 'ring-gold/30'}`}
             />
             <span className="flex flex-col leading-none">
-                <span className={`font-display text-xl font-semibold tracking-[0.22em] md:text-[1.35rem] ${inverted ? 'text-gold-light' : 'text-ink'}`}>AURA</span>
+                <span className={`font-display text-xl tracking-[0.22em] md:text-[1.35rem] ${inverted ? 'text-gold-light' : 'text-ink'}`}>AURA</span>
                 <span className={`mt-1 text-[0.58rem] font-medium tracking-[0.34em] uppercase ${inverted ? 'text-ivory/70' : 'text-gold-deep'}`}>Beauty Studio</span>
             </span>
         </Link>

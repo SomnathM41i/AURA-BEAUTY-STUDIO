@@ -47,7 +47,7 @@ export default function CustomersIndex({ customers, filters, totals }: Props) {
                         </>
                     }
                 />
-                <div className="grid gap-3 sm:grid-cols-3">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
                     <StatCard label="Total customers" value={totals.all} icon={Users} />
                     <StatCard label="Repeat customers" value={totals.repeat} hint="2 or more bookings" icon={Repeat} tone="teal" />
                     <StatCard label="Opted in to offers" value={totals.marketing} hint="Can receive promotions" icon={BellRing} />

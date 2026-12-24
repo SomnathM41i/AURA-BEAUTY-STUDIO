@@ -205,7 +205,7 @@ function ServiceDialog({ service, categories, onClose }: { service: Service | nu
                     <DialogTitle>{service ? `Edit ${service.name}` : 'Add service'}</DialogTitle>
                     <DialogDescription>Leave the price empty to show “Price on consultation”.</DialogDescription>
                 </DialogHeader>
-                <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
+                <form onSubmit={submit} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <Field label="Name" error={form.errors.name} className="sm:col-span-2">
                         <input className={inputClass} value={form.data.name} onChange={(e) => form.setData('name', e.target.value)} required />
                     </Field>

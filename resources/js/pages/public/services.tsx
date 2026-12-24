@@ -122,7 +122,7 @@ export default function Services({ catalog, promotions }: { catalog: CatalogCate
                                         <div className="group grid gap-x-6 gap-y-3 py-7 sm:grid-cols-[1fr_auto]">
                                             <div className="min-w-0">
                                                 <div className="flex items-baseline gap-3">
-                                                    <h3 className="font-display text-xl tracking-[0.04em] text-ink">{s.name}</h3>
+                                                    <h3 className="font-display text-xl text-ink">{s.name}</h3>
                                                     <span className="mb-1.5 hidden flex-1 border-b border-dotted border-taupe/40 sm:block" aria-hidden />
                                                 </div>
                                                 <div className="mt-1.5 flex flex-wrap items-center gap-2">
@@ -162,7 +162,7 @@ export default function Services({ catalog, promotions }: { catalog: CatalogCate
                             <Info className="mt-1 size-4 shrink-0 text-gold-light" />
                             Durations are approximate. Where no price is listed, the studio quotes after a quick look at your hair or nails.
                         </p>
-                        <p className="mt-6 font-display text-3xl tracking-[0.05em] md:text-4xl">Not sure what you need?</p>
+                        <p className="mt-6 font-display text-3xl md:text-4xl">Not sure what you need?</p>
                         <p className="mt-2 font-serif text-xl text-gold-light italic">Send a photo of your hair and ask.</p>
                     </div>
                     <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">

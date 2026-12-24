@@ -55,7 +55,7 @@ export default function About() {
                         <ReelTile src="/images/ig/reel-dec07.jpg" alt="A frizz-taming result in the studio" label="Frizz, tamed" className="absolute top-[22%] right-0 z-20 w-[48%] rotate-[4deg]" style={{ animationDelay: '150ms' }} />
                         <div className="reveal absolute bottom-2 left-[8%] z-30 rounded-2xl bg-ivory px-5 py-4 shadow-xl shadow-ink/10 ring-1 ring-line" style={{ animationDelay: '300ms' }}>
                             <p className="text-[0.65rem] tracking-[0.25em] text-taupe uppercase">Opened</p>
-                            <p className="font-display text-2xl tracking-[0.06em]">21 · 11 · 2026</p>
+                            <p className="font-display text-2xl">21 · 11 · 2026</p>
                         </div>
                     </div>
                 }
@@ -71,7 +71,7 @@ export default function About() {
                 </div>
                 <div className="lg:col-span-6 lg:col-start-7">
                     <Eyebrow>The space</Eyebrow>
-                    <h2 className="display mt-5 text-4xl leading-tight md:text-5xl">
+                    <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
                         Arches, wood <Accent>&amp;</Accent> gold
                     </h2>
                     <p className="mt-5 leading-relaxed text-cocoa">
@@ -86,7 +86,7 @@ export default function About() {
                             <div key={t} className="grid grid-cols-[3rem_1fr] gap-4 py-5">
                                 <dt className="font-serif text-2xl text-gold italic">{String(i + 1).padStart(2, '0')}</dt>
                                 <dd>
-                                    <span className="block font-display text-lg tracking-[0.04em] text-ink">{t}</span>
+                                    <span className="block font-display text-lg text-ink">{t}</span>
                                     <span className="mt-1 block text-sm leading-relaxed text-cocoa">{d}</span>
                                 </dd>
                             </div>
@@ -99,7 +99,7 @@ export default function About() {
             <section className="border-y border-line bg-cream/60 py-24 md:py-32">
                 <div className="mx-auto max-w-7xl px-5 md:px-8">
                     <Eyebrow>What we do</Eyebrow>
-                    <h2 className="display mt-5 text-4xl md:text-5xl">
+                    <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
                         Hair, skin <Accent>&amp;</Accent> nails
                     </h2>
                     <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -112,7 +112,7 @@ export default function About() {
                                 )}
                                 <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-ink via-ink/40 to-transparent p-6">
                                     <span className="font-serif text-3xl text-gold-light/70 italic">{String(i + 1).padStart(2, '0')}</span>
-                                    <h3 className="mt-1 font-display text-xl tracking-[0.05em]">{t}</h3>
+                                    <h3 className="mt-1 font-display text-xl">{t}</h3>
                                     <p className="mt-2 text-sm leading-relaxed text-ivory/75">{d}</p>
                                     <span className="mt-4 flex items-center gap-1.5 text-xs tracking-[0.2em] text-gold-light uppercase">
                                         See prices <ArrowRight className="size-3.5 transition group-hover:translate-x-1" />
@@ -129,7 +129,7 @@ export default function About() {
                 <div className="grid gap-12 lg:grid-cols-12">
                     <div className="lg:col-span-4">
                         <Eyebrow>The first month</Eyebrow>
-                        <h2 className="display mt-5 text-4xl leading-tight md:text-5xl">
+                        <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
                             New on <Accent>A Lane</Accent>
                         </h2>
                         <p className="mt-5 leading-relaxed text-cocoa">The studio's first weeks, as it shared them on Instagram.</p>
@@ -142,7 +142,7 @@ export default function About() {
                             <li key={date + title} className="relative pb-10 pl-8 last:pb-0 md:pl-12">
                                 <span className="absolute top-1.5 -left-[5px] size-2.5 rounded-full bg-gold ring-4 ring-ivory" aria-hidden />
                                 <p className="text-xs tracking-[0.25em] text-gold-deep uppercase">{date} 2026</p>
-                                <h3 className="mt-1.5 font-display text-xl tracking-[0.04em]">{title}</h3>
+                                <h3 className="mt-1.5 font-display text-xl">{title}</h3>
                                 <p className="mt-1 max-w-lg leading-relaxed text-cocoa">{text}</p>
                             </li>
                         ))}
@@ -156,7 +156,7 @@ export default function About() {
                 <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 md:px-8 lg:grid-cols-2">
                     <div>
                         <Eyebrow light>Visit the studio</Eyebrow>
-                        <p className="mt-5 font-display text-4xl tracking-[0.05em]">Koregaon Park, Pune</p>
+                        <p className="mt-5 font-display text-4xl">Koregaon Park, Pune</p>
                         <p className="mt-3 max-w-md text-ivory/70">{salon.address}</p>
                         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                             <Link href={route('booking.create')} className="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-8 py-4 text-sm font-medium text-ink transition hover:bg-gold-light">

@@ -87,7 +87,7 @@ export default function BusinessSettings({ settings }: { settings: Settings }) {
                 <PageHeader title="Business settings" description="These details power the public website, booking rules and WhatsApp messages." />
 
                 <Panel title="Salon profile">
-                    <div className="grid gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {text('salon_name', 'Salon name')}
                         {text('tagline', 'Tagline')}
                         <Field label="Short introduction" error={e.short_intro} className="sm:col-span-2">
@@ -103,7 +103,7 @@ export default function BusinessSettings({ settings }: { settings: Settings }) {
                 </Panel>
 
                 <Panel title="Contact & links">
-                    <div className="grid gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {text('phone', 'Contact number', { hint: 'Shown on the website as typed.' })}
                         {text('whatsapp_number', 'WhatsApp number', { hint: 'Used for click-to-chat links, e.g. 917558570768.' })}
                         {text('email', 'Email (optional)', { type: 'email' })}
@@ -114,7 +114,7 @@ export default function BusinessSettings({ settings }: { settings: Settings }) {
                 </Panel>
 
                 <Panel title="Address">
-                    <div className="grid gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {text('address_line_1', 'Address line 1')}
                         {text('address_line_2', 'Address line 2')}
                         {text('city', 'City')}
@@ -193,7 +193,7 @@ export default function BusinessSettings({ settings }: { settings: Settings }) {
                 </Panel>
 
                 <Panel title="Booking rules">
-                    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                         <Field label="Slot interval" error={e.slot_interval_minutes}>
                             <select className={inputClass} value={form.data.slot_interval_minutes} onChange={(ev) => form.setData('slot_interval_minutes', Number(ev.target.value))}>
                                 {[10, 15, 20, 30, 45, 60].map((m) => (
@@ -230,7 +230,7 @@ export default function BusinessSettings({ settings }: { settings: Settings }) {
                     ) : (
                         <div className="space-y-4">
                             {form.data.testimonials.map((t, i) => (
-                                <div key={i} className="grid gap-3 rounded-xl border border-border p-4 sm:grid-cols-2">
+                                <div key={i} className="grid grid-cols-1 gap-3 rounded-xl border border-border p-4 sm:grid-cols-2">
                                     <Field label="Name shown" error={e[`testimonials.${i}.author`]}>
                                         <input className={inputClass} value={t.author} onChange={(ev) => setTestimonial(i, { author: ev.target.value })} placeholder="e.g. Priya S." />
                                     </Field>

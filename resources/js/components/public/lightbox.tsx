@@ -42,7 +42,7 @@ export function Lightbox({ items, index, onClose, onChange }: { items: GalleryIt
             <figure className="flex max-h-full flex-col items-center" onClick={(e) => e.stopPropagation()}>
                 <img key={item.src} src={item.src} alt={item.title} className="max-h-[78vh] max-w-[88vw] rounded-2xl object-contain animate-in zoom-in-95 fade-in duration-300 md:max-w-[70vw]" />
                 <figcaption className="mt-4 flex items-center gap-4 text-sm text-ivory/80">
-                    <span className="font-display tracking-[0.06em] text-ivory">{item.title}</span>
+                    <span className="font-display text-ivory">{item.title}</span>
                     <span className="text-gold-light">{item.category}</span>
                     {item.source_url && (
                         <a href={item.source_url} target="_blank" rel="noopener" className="flex items-center gap-1.5 underline-offset-4 hover:underline">

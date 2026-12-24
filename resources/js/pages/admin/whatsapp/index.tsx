@@ -139,7 +139,7 @@ export default function WhatsAppIndex({ tab, messages, templates, placeholders, 
                                 ))}
                             </div>
                         </Panel>
-                        <div className="grid gap-4 lg:grid-cols-2">
+                        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
                             {templates.map((t) => (
                                 <TemplateEditor key={t.id} template={t} />
                             ))}
@@ -148,7 +148,7 @@ export default function WhatsAppIndex({ tab, messages, templates, placeholders, 
                 )}
 
                 {section === 'settings' && (
-                    <div className="grid gap-5 lg:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
                         <AutomationForm automation={automation} />
                         <div className="space-y-5">
                             <TestMessage />

@@ -43,7 +43,7 @@ export function ServiceCard({ service, index = 0 }: { service: PublicService; in
             </Link>
             <div className="flex flex-1 flex-col px-1 pt-5">
                 <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-display text-lg leading-snug tracking-[0.04em]">{service.name}</h3>
+                    <h3 className="font-display text-lg leading-snug">{service.name}</h3>
                     <Link href={route('booking.create', { service: service.slug })} className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-full border border-line transition group-hover:border-gold group-hover:bg-gold group-hover:text-white" aria-label={`Book ${service.name}`}>
                         <ArrowUpRight className="size-4" />
                     </Link>

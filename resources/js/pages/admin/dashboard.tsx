@@ -28,7 +28,7 @@ export default function Dashboard({ stats, today, upcoming, byDay, topServices, 
                 <div className="flex flex-col justify-between gap-2 md:flex-row md:items-end">
                     <div>
                         <p className="text-sm text-muted-foreground">{fmtDate(new Date(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</p>
-                        <h1 className="mt-1 font-display text-2xl tracking-[0.04em]">{greeting} ✨</h1>
+                        <h1 className="mt-1 font-display text-2xl">{greeting} ✨</h1>
                     </div>
                     {stats.pending > 0 && (
                         <Link href={route('admin.appointments.index', { status: 'pending' })} className="inline-flex items-center gap-2 self-start rounded-full bg-amber-50 px-4 py-2 text-sm text-amber-900 ring-1 ring-amber-200 transition hover:bg-amber-100">
@@ -45,7 +45,7 @@ export default function Dashboard({ stats, today, upcoming, byDay, topServices, 
                     <StatCard label="Customers" value={stats.customers} hint={`+${stats.new_customers_month} this month`} icon={Users} href={route('admin.customers.index')} />
                 </div>
 
-                <div className="grid gap-6 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
                     <Panel title="Today's schedule" description={`${today.length} appointment${today.length === 1 ? '' : 's'}`} className="xl:col-span-2" bodyClassName="p-0" actions={<Link href={route('admin.appointments.calendar', { view: 'day' })} className="text-xs text-gold-deep hover:underline">Day view</Link>}>
                         {today.length ? (
                             <ul className="divide-y divide-border">
@@ -76,7 +76,7 @@ export default function Dashboard({ stats, today, upcoming, byDay, topServices, 
                     </Panel>
                 </div>
 
-                <div className="grid gap-6 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
                     <Panel title="Bookings by day" description="Last 7 days and next 7 days" className="xl:col-span-2">
                         <BookingsByDayChart data={byDay} />
                     </Panel>
@@ -85,7 +85,7 @@ export default function Dashboard({ stats, today, upcoming, byDay, topServices, 
                     </Panel>
                 </div>
 
-                <div className="grid gap-6 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
                     <Panel title="Upcoming appointments" className="xl:col-span-2" bodyClassName="p-0" actions={<Link href={route('admin.appointments.index', { status: 'upcoming' })} className="text-xs text-gold-deep hover:underline">View all</Link>}>
                         {upcoming.length ? (
                             <ul className="divide-y divide-border">

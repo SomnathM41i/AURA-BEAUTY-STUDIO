@@ -26,7 +26,7 @@ export default function Contact() {
                 <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pt-12 pb-16 md:px-8 md:pt-16 lg:grid-cols-12">
                     <div className="reveal lg:col-span-5">
                         <Eyebrow>Contact &amp; location</Eyebrow>
-                        <h1 className="display mt-6 text-[2.6rem] leading-[1.05] sm:text-6xl">
+                        <h1 className="display mt-6 text-[3.4rem] leading-[0.96] sm:text-7xl">
                             Come <Accent>say hello</Accent>
                         </h1>
                         <address className="mt-7 text-[1.1rem] leading-relaxed text-ink not-italic">
@@ -34,7 +34,7 @@ export default function Contact() {
                                 <span key={l} className="block">{l}</span>
                             ))}
                         </address>
-                        <a href={salon.phone_href} className="mt-6 inline-block font-display text-3xl tracking-[0.06em] text-ink transition hover:text-gold-deep">
+                        <a href={salon.phone_href} className="mt-6 inline-block font-display text-3xl text-ink transition hover:text-gold-deep">
                             {salon.phone}
                         </a>
                         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -68,7 +68,7 @@ export default function Contact() {
                                 </span>
                                 <span>
                                     <span className="block text-xs tracking-[0.25em] text-taupe uppercase group-hover:text-ivory/60">{label}</span>
-                                    <span className="mt-1 block truncate font-display text-lg tracking-[0.04em]">{value}</span>
+                                    <span className="mt-1 block truncate font-display text-lg">{value}</span>
                                 </span>
                             </a>
                         </li>
@@ -81,7 +81,7 @@ export default function Contact() {
                 <div className="mx-auto grid max-w-7xl gap-14 px-5 py-20 md:px-8 md:py-24 lg:grid-cols-12">
                     <div className="lg:col-span-5">
                         <Eyebrow>Finding us</Eyebrow>
-                        <h2 className="display mt-5 text-4xl leading-tight">
+                        <h2 className="display mt-5 text-[2.75rem] leading-[1]">
                             Off German <Accent>Bakery Road</Accent>
                         </h2>
                         <ol className="mt-9 space-y-6">

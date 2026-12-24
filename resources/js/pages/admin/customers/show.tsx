@@ -34,7 +34,7 @@ export default function CustomerShow({ customer: c, appointments, services, mess
                     <div className="flex items-center gap-4">
                         <span className="grid size-14 place-items-center rounded-full bg-blush font-display text-xl text-gold-deep">{c.name.charAt(0)}</span>
                         <div>
-                            <h1 className="font-display text-xl tracking-[0.03em]">{c.name}</h1>
+                            <h1 className="font-display text-xl">{c.name}</h1>
                             <p className="mt-0.5 text-sm text-muted-foreground">
                                 Customer since {fmtDate(c.created_at, { day: 'numeric', month: 'long', year: 'numeric' })} · via {SOURCE_LABEL[c.source] ?? c.source}
                             </p>
@@ -63,7 +63,7 @@ export default function CustomerShow({ customer: c, appointments, services, mess
                     <Metric label="Recorded spend" value={spend ? formatINR(spend) : '—'} hint="From listed prices" />
                 </div>
 
-                <div className="grid gap-5 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-5 xl:grid-cols-3">
                     <div className="space-y-5 xl:col-span-2">
                         <Panel title="Booking history" bodyClassName="p-0">
                             {appointments.length ? (

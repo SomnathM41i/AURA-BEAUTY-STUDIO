@@ -68,7 +68,7 @@ export default function Promotions({ promotions, services }: { promotions: Promo
                     }
                 />
                 {promotions.length ? (
-                    <div className="grid gap-4 lg:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
                         {promotions.map((p) => (
                             <Panel key={p.id} bodyClassName="p-5">
                                 <div className="flex items-start gap-4">
@@ -142,7 +142,7 @@ function PromotionDialog({ promotion, services, onClose }: { promotion: Promotio
                     <DialogTitle>{promotion ? 'Edit promotion' : 'New promotion'}</DialogTitle>
                     <DialogDescription>Discounted prices are shown next to the regular price on the website.</DialogDescription>
                 </DialogHeader>
-                <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
+                <form onSubmit={submit} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <Field label="Title" error={form.errors.title} className="sm:col-span-2">
                         <input className={inputClass} value={form.data.title} onChange={(e) => form.setData('title', e.target.value)} placeholder="e.g. Hair Treatment Week" required />
                     </Field>

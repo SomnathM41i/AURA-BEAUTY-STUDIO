@@ -31,7 +31,7 @@ export default function GalleryAdmin({ images, categories }: { images: Image[]; 
             <div className="space-y-5 p-4 md:p-6">
                 <PageHeader title="Gallery" description="Photos shown on the website gallery and homepage. Only publish photos the salon owns or has permission to use." />
                 <Panel title="Add a photo">
-                    <form onSubmit={submit} className="grid gap-4 md:grid-cols-[1fr_200px_1fr_auto] md:items-end">
+                    <form onSubmit={submit} className="grid grid-cols-1 gap-4 md:grid-cols-[1fr_200px_1fr_auto] md:items-end">
                         <Field label="Title" error={form.errors.title}>
                             <input className={inputClass} value={form.data.title} onChange={(e) => form.setData('title', e.target.value)} required />
                         </Field>

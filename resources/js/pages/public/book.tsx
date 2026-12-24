@@ -163,7 +163,7 @@ export default function Book({ catalog, preselected, bookingWindow }: Props) {
                                                         {s.image ? <img src={s.image} alt="" className="size-full object-cover" /> : <span className="slats grid size-full place-items-center font-display text-gold/60">A</span>}
                                                     </span>
                                                     <span className="min-w-0 flex-1">
-                                                        <span className="block font-display text-[0.95rem] tracking-[0.03em] text-ink">{s.name}</span>
+                                                        <span className="block font-display text-[0.95rem] text-ink">{s.name}</span>
                                                         <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
                                                             <PriceTag service={s} />
                                                             <span className="text-taupe">{durationLabel(s.duration_minutes)}</span>
@@ -291,7 +291,7 @@ export default function Book({ catalog, preselected, bookingWindow }: Props) {
                                 <div className="flex items-center gap-4 border-b border-line bg-blush/40 p-5">
                                     {service.image && <img src={service.image} alt="" className="size-16 rounded-t-full rounded-b-lg object-cover" />}
                                     <div>
-                                        <p className="font-display text-lg tracking-[0.03em]">{service.name}</p>
+                                        <p className="font-display text-lg">{service.name}</p>
                                         <p className="text-sm">
                                             <PriceTag service={service} /> · <span className="text-taupe">approx. {durationLabel(service.duration_minutes)}</span>
                                         </p>
@@ -345,7 +345,7 @@ export default function Book({ catalog, preselected, bookingWindow }: Props) {
             {/* Mobile summary bar */}
             {service && step < 5 && (
                 <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-ivory/95 px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-sm lg:hidden">
-                    <p className="truncate font-display text-sm tracking-[0.03em]">{service.name}</p>
+                    <p className="truncate font-display text-sm">{service.name}</p>
                     <p className="truncate text-xs text-taupe">{[dateLabel, timeLabel].filter(Boolean).join(' · ') || 'Choose a date to continue'}</p>
                 </div>
             )}
@@ -424,7 +424,7 @@ function MonthCalendar({
                 <button type="button" onClick={() => shift(-1)} disabled={month <= minMonth} className="grid size-10 place-items-center rounded-full border border-line transition hover:border-gold disabled:opacity-30" aria-label="Previous month">
                     <ChevronLeft className="size-4" />
                 </button>
-                <p className="font-display text-lg tracking-[0.08em]">{first.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}</p>
+                <p className="font-display text-lg">{first.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}</p>
                 <button type="button" onClick={() => shift(1)} disabled={month >= maxMonth} className="grid size-10 place-items-center rounded-full border border-line transition hover:border-gold disabled:opacity-30" aria-label="Next month">
                     <ChevronRight className="size-4" />
                 </button>

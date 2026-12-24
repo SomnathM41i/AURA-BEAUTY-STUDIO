@@ -21,9 +21,8 @@
         "typescript-eslint": "^8.23.0"
     },
     "dependencies": {
-        "@fontsource-variable/jost": "^5.3.1",
-        "@fontsource/cinzel": "^5.3.1",
-        "@fontsource/cormorant-garamond": "^5.3.1",
+        "@fontsource-variable/hanken-grotesk": "^5.3.1",
+        "@fontsource/instrument-serif": "^5.3.1",
         "@headlessui/react": "^2.2.0",
         "@inertiajs/react": "^2.0.0",
         "@radix-ui/react-avatar": "^1.1.3",

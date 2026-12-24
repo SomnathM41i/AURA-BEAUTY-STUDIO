@@ -71,7 +71,7 @@ export default function Calendar({ view, date, range, appointments, dayHours, ca
                         <button type="button" onClick={() => shift(1)} className="grid size-9 place-items-center rounded-lg border border-border hover:border-gold" aria-label="Next">
                             <ChevronRight className="size-4" />
                         </button>
-                        <h2 className="ml-2 font-display text-lg tracking-[0.03em]">{title}</h2>
+                        <h2 className="ml-2 font-display text-lg">{title}</h2>
                     </div>
                     <div className="inline-flex rounded-lg bg-muted p-1" role="tablist">
                         {(['day', 'week', 'month'] as View[]).map((v) => (

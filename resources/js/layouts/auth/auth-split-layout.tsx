@@ -35,7 +35,7 @@ export default function AuthSplitLayout({ children, title, description }: AuthLa
                         <img src={salon.logo} alt={salon.salon_name} className="size-20 rounded-full ring-1 ring-gold/40" />
                     </Link>
                     <div className="text-center">
-                        <h1 className="font-display text-2xl tracking-[0.06em] text-ink">{title}</h1>
+                        <h1 className="font-display text-2xl text-ink">{title}</h1>
                         <p className="mt-2 text-sm text-balance text-muted-foreground">{description}</p>
                     </div>
                     {children}

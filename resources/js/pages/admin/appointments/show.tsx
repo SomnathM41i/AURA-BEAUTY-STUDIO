@@ -55,7 +55,7 @@ export default function AppointmentShow({ appointment: a, customer, consent, his
                         </div>
                         <div>
                             <div className="flex flex-wrap items-center gap-2">
-                                <h1 className="font-display text-xl tracking-[0.03em]">{a.service_name}</h1>
+                                <h1 className="font-display text-xl">{a.service_name}</h1>
                                 <StatusBadge status={a.status} />
                             </div>
                             <p className="mt-1 text-sm text-muted-foreground">
@@ -104,10 +104,10 @@ export default function AppointmentShow({ appointment: a, customer, consent, his
                     </p>
                 )}
 
-                <div className="grid gap-5 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-5 xl:grid-cols-3">
                     <div className="space-y-5 xl:col-span-2">
                         <Panel title="Booking details">
-                            <dl className="grid gap-x-6 gap-y-4 text-sm sm:grid-cols-3">
+                            <dl className="grid grid-cols-1 gap-x-6 gap-y-4 text-sm sm:grid-cols-3">
                                 <Detail label="Service" value={a.service_name} />
                                 <Detail label="Duration" value={`${a.duration_minutes} min`} />
                                 <Detail label="Price" value={price != null ? `${formatINR(price)}${a.discount_percent ? ` (${a.discount_percent}% off)` : ''}` : 'On consultation'} />

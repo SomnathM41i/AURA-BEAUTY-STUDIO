@@ -1,6 +1,6 @@
 import { Link, usePage } from '@inertiajs/react';
 import { ArrowRight, ArrowUpRight, CalendarHeart, Check, CheckCheck, Instagram, Play, Quote, Sparkle } from 'lucide-react';
-import { Eyebrow, ReelTile } from '@/components/public/editorial';
+import { Eyebrow } from '@/components/public/editorial';
 import { ContactList, DirectionsButton, MapFrame } from '@/components/public/visit-section';
 import { WhatsAppIcon } from '@/components/public/whatsapp-icon';
 import PublicLayout from '@/layouts/public-layout';
@@ -35,9 +35,9 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                             Newly opened · A Lane, off German Bakery Road
                         </p>
 
-                        <h1 className="display mt-7 text-[2.9rem] leading-[1.02] sm:text-6xl lg:text-[4.6rem]">
+                        <h1 className="display mt-7 text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[6.2rem]">
                             Your Beauty,
-                            <span className="mt-2 block font-serif text-[0.95em] font-medium tracking-normal text-gold-deep italic">Our Passion</span>
+                            <span className="block font-serif text-gold-deep italic">Our Passion</span>
                         </h1>
 
                         <p className="mt-7 max-w-lg text-[1.08rem] leading-relaxed text-cocoa">
@@ -60,39 +60,28 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                                 ['21.11.26', 'Doors opened'],
                             ].map(([v, l]) => (
                                 <div key={l}>
-                                    <dt className="font-display text-xl tracking-[0.06em] text-ink md:text-2xl">{v}</dt>
+                                    <dt className="font-display text-3xl text-ink md:text-[2.2rem]">{v}</dt>
                                     <dd className="mt-1 text-xs leading-snug text-taupe">{l}</dd>
                                 </div>
                             ))}
                         </dl>
                     </div>
 
-                    {/* Real reels from the studio, kept at their native phone proportions */}
-                    <div className="relative mx-auto h-[470px] w-full max-w-[520px] sm:h-[560px] lg:col-span-6 lg:mr-0 lg:h-[620px]">
-                        <ReelTile
-                            src="/images/ig/reel-dec02.jpg"
-                            alt="Soft layered blowout at the studio"
-                            label="Blowout"
-                            className="absolute top-[16%] left-0 z-10 w-[38%] -rotate-[5deg]"
-                            style={{ animationDelay: '250ms' }}
-                        />
-                        <ReelTile
-                            src="/images/ig/haircut-reel.jpg"
-                            alt="Feather cut finished in the studio's styling chair"
-                            label="Feather cut"
-                            className="absolute top-0 left-[22%] z-20 w-[56%]"
-                            style={{ animationDelay: '100ms' }}
-                        />
-                        <ReelTile
-                            src="/images/ig/reel-dec15.jpg"
-                            alt="Gold-detailed nail art set"
-                            label="Nail art"
-                            className="absolute top-[24%] right-0 z-30 w-[38%] rotate-[5deg]"
-                            style={{ animationDelay: '400ms' }}
-                        />
-                        <div className="reveal absolute -top-2 right-[6%] z-40 grid size-20 place-items-center rounded-full bg-ivory p-1 shadow-xl shadow-ink/15 sm:size-24" style={{ animationDelay: '550ms' }}>
-                            <img src={salon.logo} alt="AURA Beauty Studio logo" className="size-full rounded-full object-cover" />
-                        </div>
+                    {/* Real photos from the studio: the arch echoes its backlit mirrors */}
+                    <div className="relative isolate mx-auto w-full max-w-[540px] pb-12 lg:col-span-6 lg:mr-0">
+                        <figure className="reveal relative w-[68%] overflow-hidden rounded-t-full rounded-b-[2rem] ring-1 ring-gold/40 ring-offset-8 ring-offset-ivory" style={{ animationDelay: '100ms' }}>
+                            <img src="/images/ig/haircut-reel.jpg" alt="A feather cut finished in the studio's sea-green chair" className="aspect-[9/13] w-full object-cover object-[50%_40%]" fetchPriority="high" />
+                        </figure>
+                        <blockquote className="reveal absolute top-[14%] right-0 w-[30%] text-right" style={{ animationDelay: '250ms' }}>
+                            <p className="font-serif text-[1.35rem] leading-[1.15] text-cocoa italic sm:text-[1.6rem]">“I’ve got feathers in my hair”</p>
+                            <footer className="mt-3 text-[0.65rem] tracking-[0.25em] text-taupe uppercase">From the studio’s reels</footer>
+                        </blockquote>
+                        <figure className="reveal absolute right-0 bottom-0 w-[42%] overflow-hidden rounded-[1.5rem] shadow-2xl shadow-ink/20 ring-[6px] ring-ivory" style={{ animationDelay: '400ms' }}>
+                            <img src="/images/ig/reel-dec15.jpg" alt="A gold-detailed nail art set" className="aspect-[4/5] w-full object-cover" />
+                            <figcaption className="absolute inset-x-2.5 bottom-2.5 flex items-center gap-2 rounded-full bg-ivory/90 px-3 py-1.5 text-[0.7rem] font-medium tracking-wide text-ink backdrop-blur-sm">
+                                <span className="size-1.5 rounded-full bg-gold" aria-hidden /> Nail art
+                            </figcaption>
+                        </figure>
                     </div>
                 </div>
             </section>
@@ -134,8 +123,8 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
             <section className="mx-auto grid max-w-7xl gap-12 px-5 py-24 md:px-8 md:py-32 lg:grid-cols-12" aria-labelledby="menu-heading">
                 <div className="self-start lg:sticky lg:top-28 lg:col-span-4">
                     <Eyebrow>The menu</Eyebrow>
-                    <h2 id="menu-heading" className="display mt-5 text-4xl leading-tight md:text-5xl">
-                        Hair, skin <span className="font-serif tracking-normal text-gold-deep italic">&amp;</span> nails
+                    <h2 id="menu-heading" className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
+                        Hair, skin <span className="font-serif text-gold-deep italic">&amp;</span> nails
                     </h2>
                     <p className="mt-5 leading-relaxed text-cocoa">
                         Prices appear where the studio has published them. Everything else is quoted after a quick look at your hair, because no two heads of hair are the same.
@@ -206,7 +195,7 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                 <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 md:px-8 lg:grid-cols-2">
                     <div className="order-2 lg:order-1">
                         <Eyebrow>Most asked about</Eyebrow>
-                        <h2 className="display mt-5 text-4xl md:text-5xl">Hair Botox</h2>
+                        <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">Hair Botox</h2>
                         <p className="mt-3 font-serif text-2xl text-gold-deep italic">from ₹3,000 onwards</p>
                         <ul className="mt-8 space-y-4">
                             {['Tames frizz for smooth, manageable hair', 'Deep nourishment from root to tip', 'A soft, glossy shine'].map((t) => (
@@ -220,7 +209,7 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                         </ul>
                         <div className="mt-10 border-l-2 border-gold pl-5">
                             <p className="text-xs tracking-[0.25em] text-gold-deep uppercase">Just introduced</p>
-                            <p className="mt-1.5 font-display text-xl tracking-[0.05em]">Permanent Hair Spa</p>
+                            <p className="mt-1.5 font-display text-xl">Permanent Hair Spa</p>
                             <p className="mt-1 font-serif text-lg text-cocoa italic">Less frizz. Less fuss. More grace.</p>
                         </div>
                         <div className="mt-9 flex flex-wrap gap-3">
@@ -248,7 +237,7 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                 <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-5 md:flex-row md:items-end md:px-8">
                     <div>
                         <Eyebrow>From the chair</Eyebrow>
-                        <h2 id="reels-heading" className="display mt-5 text-4xl md:text-5xl">Recent work</h2>
+                        <h2 id="reels-heading" className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">Recent work</h2>
                         <p className="mt-4 max-w-md text-cocoa">Straight from the studio's Instagram. Tap any reel to watch it there.</p>
                     </div>
                     <div className="flex gap-3">
@@ -285,8 +274,8 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                 <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 md:px-8 lg:grid-cols-2">
                     <div>
                         <Eyebrow>Booking</Eyebrow>
-                        <h2 className="display mt-5 text-4xl leading-tight md:text-5xl">
-                            Pick a slot, <span className="font-serif tracking-normal text-gold-deep italic">or just say hello</span>
+                        <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
+                            Pick a slot, <span className="font-serif text-gold-deep italic">or just say hello</span>
                         </h2>
                         <ol className="mt-9 space-y-6">
                             {[
@@ -350,7 +339,7 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
                 <section className="py-24">
                     <div className="mx-auto max-w-7xl px-5 md:px-8">
                         <Eyebrow>Kind words</Eyebrow>
-                        <h2 className="display mt-5 text-4xl">From our clients</h2>
+                        <h2 className="display mt-5 text-[2.75rem] leading-[1]">From our clients</h2>
                         <div className="mt-12 grid gap-6 md:grid-cols-3">
                             {testimonials.map((t, i) => (
                                 <figure key={i} className="rounded-3xl bg-ivory p-8 ring-1 ring-line">
@@ -371,8 +360,8 @@ export default function Home({ menu, gallery, promotions, testimonials }: Props)
             <section className="mx-auto grid max-w-7xl gap-12 px-5 py-24 md:px-8 md:py-32 lg:grid-cols-12">
                 <div className="lg:col-span-5">
                     <Eyebrow>Visit</Eyebrow>
-                    <h2 className="display mt-5 text-4xl leading-tight md:text-5xl">
-                        Find us on <span className="font-serif tracking-normal text-gold-deep italic">A Lane</span>
+                    <h2 className="display mt-5 text-[2.75rem] leading-[1] md:text-[3.9rem]">
+                        Find us on <span className="font-serif text-gold-deep italic">A Lane</span>
                     </h2>
                     <p className="mt-5 leading-relaxed text-cocoa">
                         Turn into A Lane from German Bakery Road and look for Zeenath Housing Society. The view on the right shows the lane as you arrive.

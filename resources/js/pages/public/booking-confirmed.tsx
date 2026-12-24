@@ -45,7 +45,7 @@ export default function BookingConfirmed({ booking, whatsappUrl }: Props) {
                         <div className="flex items-center justify-between gap-4 bg-ink px-6 py-4 text-ivory">
                             <div>
                                 <p className="text-[0.65rem] tracking-[0.25em] text-gold-light uppercase">Booking reference</p>
-                                <p className="font-display text-xl tracking-[0.12em]">{booking.reference}</p>
+                                <p className="font-display text-xl">{booking.reference}</p>
                             </div>
                             <button
                                 type="button"

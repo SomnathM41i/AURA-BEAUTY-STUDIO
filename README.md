@@ -143,6 +143,31 @@ There are 40 tests. They cover booking validation, capacity and overlap preventi
 | Type: **Cinzel** (display, echoing the logo's serif capitals), **Cormorant Garamond** italic (accents), **Jost** (body) | self-hosted fonts | |
 | Motifs: arched image frames and a fine vertical-slat texture | | The studio's arched LED mirrors and wood-slat walls |
 
+## Deploying on shared hosting (Hostinger)
+
+Two files are included for hosting where the project folder is the website root:
+
+- **`.htaccess`** (project root) sends every request into `public/` and blocks `.env`, `.git` and the application folders.
+- **`public/deploy.php`** is a deployment page protected by `DEPLOY_KEY`.
+
+First deployment:
+
+1. Deploy the repository with hPanel's Git deployment. Hostinger runs `composer install` for you.
+2. In File Manager, copy `.env.example` to `.env` and set:
+   - `APP_ENV=production`
+   - `APP_DEBUG=false`
+   - `APP_URL=https://your-domain`
+   - `DEPLOY_KEY=` followed by 32 or more random characters (`php -r "echo bin2hex(random_bytes(24));"`)
+   - optionally `DEMO_ADMIN_PASSWORD`
+3. Open `https://your-domain/deploy.php`, enter the key and press **Deploy now**. It pulls the code, installs packages, generates `APP_KEY`, creates the SQLite database, migrates and caches. Then press **Seed demo data** once.
+4. The checks panel lists anything still missing.
+
+Later updates: push to `main`, then press **Deploy now**.
+
+To switch the page off, empty `DEPLOY_KEY`. Every action is logged to `storage/logs/deploy.log`.
+
+The server cannot build the CSS and JavaScript (`public/build` is git-ignored and shared hosting has no Node.js), so run `npm run build` locally and upload `public/build`.
+
 ## Before going live
 
 See the owner-confirmation list in [docs/RESEARCH.md](docs/RESEARCH.md#items-that-need-owner-confirmation). Then:

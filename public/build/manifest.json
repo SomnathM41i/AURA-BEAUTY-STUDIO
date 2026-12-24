@@ -1,324 +1,324 @@
 {
-  "_app-layout-CJUeTYtb.js": {
-    "file": "assets/app-layout-CJUeTYtb.js",
+  "_app-layout-BBdJVDA4.js": {
+    "file": "assets/app-layout-BBdJVDA4.js",
     "name": "app-layout",
     "imports": [
       "resources/js/app.tsx",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
     ]
   },
-  "_arrow-right-BvSanx4w.js": {
-    "file": "assets/arrow-right-BvSanx4w.js",
+  "_arrow-right-BYrntC6v.js": {
+    "file": "assets/arrow-right-BYrntC6v.js",
     "name": "arrow-right",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_arrow-up-right-DGwOOFVb.js": {
-    "file": "assets/arrow-up-right-DGwOOFVb.js",
+  "_arrow-up-right-CB-RotU9.js": {
+    "file": "assets/arrow-up-right-CB-RotU9.js",
     "name": "arrow-up-right",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_auth-layout-DyZjdR3u.js": {
-    "file": "assets/auth-layout-DyZjdR3u.js",
+  "_auth-layout-CioCs2_3.js": {
+    "file": "assets/auth-layout-CioCs2_3.js",
     "name": "auth-layout",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_bell-ring-DaliiEFL.js": {
-    "file": "assets/bell-ring-DaliiEFL.js",
+  "_bell-ring-BDe-mqEX.js": {
+    "file": "assets/bell-ring-BDe-mqEX.js",
     "name": "bell-ring",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_button-CSCGzLGR.js": {
-    "file": "assets/button-CSCGzLGR.js",
+  "_button-CZa-C19M.js": {
+    "file": "assets/button-CZa-C19M.js",
     "name": "button",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_calendar-clock-C-wBeGLK.js": {
-    "file": "assets/calendar-clock-C-wBeGLK.js",
+  "_calendar-clock-CHRWgfzN.js": {
+    "file": "assets/calendar-clock-CHRWgfzN.js",
     "name": "calendar-clock",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_calendar-days-DgttQMz1.js": {
-    "file": "assets/calendar-days-DgttQMz1.js",
+  "_calendar-days-DGxYwanm.js": {
+    "file": "assets/calendar-days-DGxYwanm.js",
     "name": "calendar-days",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_check-1ZAf_4Tb.js": {
-    "file": "assets/check-1ZAf_4Tb.js",
+  "_check-Bf7e95Ie.js": {
+    "file": "assets/check-Bf7e95Ie.js",
     "name": "check",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_check-check-jIdHFSXk.js": {
-    "file": "assets/check-check-jIdHFSXk.js",
+  "_check-check-Cbz4-yVe.js": {
+    "file": "assets/check-check-Cbz4-yVe.js",
     "name": "check-check",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_chevron-left-D6PDFTfM.js": {
-    "file": "assets/chevron-left-D6PDFTfM.js",
+  "_chevron-left-zn0JiE9B.js": {
+    "file": "assets/chevron-left-zn0JiE9B.js",
     "name": "chevron-left",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_chevron-right-CCLl-wWh.js": {
-    "file": "assets/chevron-right-CCLl-wWh.js",
+  "_chevron-right-DxJ7KmH1.js": {
+    "file": "assets/chevron-right-DxJ7KmH1.js",
     "name": "chevron-right",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_clock-DHKJm-B0.js": {
-    "file": "assets/clock-DHKJm-B0.js",
+  "_clock-B-gCJdjm.js": {
+    "file": "assets/clock-B-gCJdjm.js",
     "name": "clock",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_copy-CRcDIUmv.js": {
-    "file": "assets/copy-CRcDIUmv.js",
+  "_copy-BNI6V8wb.js": {
+    "file": "assets/copy-BNI6V8wb.js",
     "name": "copy",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_createLucideIcon-BPh4YSF5.js": {
-    "file": "assets/createLucideIcon-BPh4YSF5.js",
+  "_createLucideIcon-DIFYZu9M.js": {
+    "file": "assets/createLucideIcon-DIFYZu9M.js",
     "name": "createLucideIcon",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_editorial-B8PrtZJJ.js": {
-    "file": "assets/editorial-B8PrtZJJ.js",
+  "_editorial-DZXZVXM-.js": {
+    "file": "assets/editorial-DZXZVXM-.js",
     "name": "editorial",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_external-link-lMvtnVtK.js": {
-    "file": "assets/external-link-lMvtnVtK.js",
+  "_external-link-B4TISHvM.js": {
+    "file": "assets/external-link-B4TISHvM.js",
     "name": "external-link",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_hourglass-DzWH0Los.js": {
-    "file": "assets/hourglass-DzWH0Los.js",
+  "_hourglass-DmChvVo9.js": {
+    "file": "assets/hourglass-DmChvVo9.js",
     "name": "hourglass",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_inbox-BBciU7ML.js": {
-    "file": "assets/inbox-BBciU7ML.js",
+  "_inbox-DvDrsF98.js": {
+    "file": "assets/inbox-DvDrsF98.js",
     "name": "inbox",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_index-Cyn_nMMC.js": {
-    "file": "assets/index-Cyn_nMMC.js",
+  "_index-BgR4DHqv.js": {
+    "file": "assets/index-BgR4DHqv.js",
     "name": "index",
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js"
+      "_button-CZa-C19M.js"
     ]
   },
-  "_info-C_9yhmUE.js": {
-    "file": "assets/info-C_9yhmUE.js",
+  "_info-DT3cSQNj.js": {
+    "file": "assets/info-DT3cSQNj.js",
     "name": "info",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_input-BuU_Cp8a.js": {
-    "file": "assets/input-BuU_Cp8a.js",
+  "_input-bGqj4P-h.js": {
+    "file": "assets/input-bGqj4P-h.js",
     "name": "input",
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js"
+      "_button-CZa-C19M.js"
     ]
   },
-  "_label-BoEQYBaz.js": {
-    "file": "assets/label-BoEQYBaz.js",
+  "_label-BNTsDNpZ.js": {
+    "file": "assets/label-BNTsDNpZ.js",
     "name": "label",
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js"
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js"
     ]
   },
-  "_layout-CjuokGpo.js": {
-    "file": "assets/layout-CjuokGpo.js",
+  "_layout-Dws8V1YC.js": {
+    "file": "assets/layout-Dws8V1YC.js",
     "name": "layout",
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js",
-      "_app-layout-CJUeTYtb.js"
+      "_button-CZa-C19M.js",
+      "_app-layout-BBdJVDA4.js"
     ]
   },
-  "_loader-circle-BMHXOjB_.js": {
-    "file": "assets/loader-circle-BMHXOjB_.js",
+  "_loader-circle-Dq7hL8EK.js": {
+    "file": "assets/loader-circle-Dq7hL8EK.js",
     "name": "loader-circle",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_new-booking-dialog-BBn4mwHn.js": {
-    "file": "assets/new-booking-dialog-BBn4mwHn.js",
+  "_new-booking-dialog-GPxyNmRW.js": {
+    "file": "assets/new-booking-dialog-GPxyNmRW.js",
     "name": "new-booking-dialog",
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_slot-picker-BlmXYZuB.js",
-      "_loader-circle-BMHXOjB_.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_slot-picker-DiZgo_HY.js",
+      "_loader-circle-Dq7hL8EK.js"
     ]
   },
-  "_pencil-BiuWIDdn.js": {
-    "file": "assets/pencil-BiuWIDdn.js",
+  "_pencil-BJZF0DU1.js": {
+    "file": "assets/pencil-BJZF0DU1.js",
     "name": "pencil",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_phone-BZVMjvzV.js": {
-    "file": "assets/phone-BZVMjvzV.js",
+  "_phone-DeHy2u2m.js": {
+    "file": "assets/phone-DeHy2u2m.js",
     "name": "phone",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_play-DgzdVL7e.js": {
-    "file": "assets/play-DgzdVL7e.js",
+  "_play-D2qArULt.js": {
+    "file": "assets/play-D2qArULt.js",
     "name": "play",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_public-layout-B_he1QiA.js": {
-    "file": "assets/public-layout-B_he1QiA.js",
+  "_public-layout-BRcgwnSm.js": {
+    "file": "assets/public-layout-BRcgwnSm.js",
     "name": "public-layout",
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_phone-BZVMjvzV.js",
-      "_sparkles-C4PfBRIY.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_phone-DeHy2u2m.js",
+      "_sparkles-NuAPYJrL.js"
     ]
   },
-  "_search-DPuB7qsx.js": {
-    "file": "assets/search-DPuB7qsx.js",
+  "_search-Cj-5IWuW.js": {
+    "file": "assets/search-Cj-5IWuW.js",
     "name": "search",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_send-B5vejiYr.js": {
-    "file": "assets/send-B5vejiYr.js",
+  "_send--hgRMV1s.js": {
+    "file": "assets/send--hgRMV1s.js",
     "name": "send",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_shield-check-DqSzG6bx.js": {
-    "file": "assets/shield-check-DqSzG6bx.js",
+  "_shield-check-BHBjfyrI.js": {
+    "file": "assets/shield-check-BHBjfyrI.js",
     "name": "shield-check",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_shield-off-xBZcj9Ss.js": {
-    "file": "assets/shield-off-xBZcj9Ss.js",
+  "_shield-off-CQC2603h.js": {
+    "file": "assets/shield-off-CQC2603h.js",
     "name": "shield-off",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_slot-picker-BlmXYZuB.js": {
-    "file": "assets/slot-picker-BlmXYZuB.js",
+  "_slot-picker-DiZgo_HY.js": {
+    "file": "assets/slot-picker-DiZgo_HY.js",
     "name": "slot-picker",
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_button-CSCGzLGR.js",
-      "_app-layout-CJUeTYtb.js",
-      "_loader-circle-BMHXOjB_.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_button-CZa-C19M.js",
+      "_app-layout-BBdJVDA4.js",
+      "_loader-circle-Dq7hL8EK.js"
     ]
   },
-  "_sparkles-C4PfBRIY.js": {
-    "file": "assets/sparkles-C4PfBRIY.js",
+  "_sparkles-NuAPYJrL.js": {
+    "file": "assets/sparkles-NuAPYJrL.js",
     "name": "sparkles",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_text-link-DquFVDSe.js": {
-    "file": "assets/text-link-DquFVDSe.js",
+  "_text-link-DaBNdh0b.js": {
+    "file": "assets/text-link-DaBNdh0b.js",
     "name": "text-link",
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js"
+      "_button-CZa-C19M.js"
     ]
   },
-  "_transition-D8waEJKy.js": {
-    "file": "assets/transition-D8waEJKy.js",
+  "_transition-q46vYCSy.js": {
+    "file": "assets/transition-q46vYCSy.js",
     "name": "transition",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_trash-2-CXgfdH08.js": {
-    "file": "assets/trash-2-CXgfdH08.js",
+  "_trash-2-rWm0soJM.js": {
+    "file": "assets/trash-2-rWm0soJM.js",
     "name": "trash-2",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js"
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_visit-section-Ch7KzGLA.js": {
-    "file": "assets/visit-section-Ch7KzGLA.js",
+  "_visit-section-D3kdfDAr.js": {
+    "file": "assets/visit-section-D3kdfDAr.js",
     "name": "visit-section",
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_phone-BZVMjvzV.js",
-      "_clock-DHKJm-B0.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_phone-DeHy2u2m.js",
+      "_clock-B-gCJdjm.js",
+      "_createLucideIcon-DIFYZu9M.js"
     ]
   },
-  "_whatsapp-icon-v3CRLoJc.js": {
-    "file": "assets/whatsapp-icon-v3CRLoJc.js",
+  "_whatsapp-icon-DtOzoaOz.js": {
+    "file": "assets/whatsapp-icon-DtOzoaOz.js",
     "name": "whatsapp-icon",
     "imports": [
-      "_createLucideIcon-BPh4YSF5.js",
+      "_createLucideIcon-DIFYZu9M.js",
       "resources/js/app.tsx"
     ]
   },
@@ -452,7 +452,7 @@
     "isEntry": true
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-Btck5N1W.js",
+    "file": "assets/app-BgSVSHpu.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
@@ -523,579 +523,1551 @@
     ]
   },
   "resources/js/pages/admin/appointments/calendar.tsx": {
-    "file": "assets/calendar-CCwhSEOR.js",
+    "file": "assets/calendar-Fee1TP1u.js",
     "name": "calendar",
     "src": "resources/js/pages/admin/appointments/calendar.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_button-CSCGzLGR.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_chevron-left-D6PDFTfM.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_button-CZa-C19M.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_chevron-left-zn0JiE9B.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/appointments/index.tsx": {
-    "file": "assets/index-BwTIzeAz.js",
+    "file": "assets/index-B4kcASdG.js",
     "name": "index",
     "src": "resources/js/pages/admin/appointments/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_new-booking-dialog-BBn4mwHn.js",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_button-CSCGzLGR.js",
-      "_search-DPuB7qsx.js",
-      "_calendar-days-DgttQMz1.js",
-      "_slot-picker-BlmXYZuB.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js"
+      "_new-booking-dialog-GPxyNmRW.js",
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_button-CZa-C19M.js",
+      "_search-Cj-5IWuW.js",
+      "_calendar-days-DGxYwanm.js",
+      "_slot-picker-DiZgo_HY.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/appointments/show.tsx": {
-    "file": "assets/show-Da6KRizO.js",
+    "file": "assets/show-B1LQSWdg.js",
     "name": "show",
     "src": "resources/js/pages/admin/appointments/show.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_slot-picker-BlmXYZuB.js",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_check-1ZAf_4Tb.js",
-      "_check-check-jIdHFSXk.js",
-      "_calendar-clock-C-wBeGLK.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_send-B5vejiYr.js",
-      "_phone-BZVMjvzV.js",
-      "_shield-off-xBZcj9Ss.js",
-      "_shield-check-DqSzG6bx.js",
-      "_bell-ring-DaliiEFL.js",
-      "_clock-DHKJm-B0.js",
-      "_button-CSCGzLGR.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_slot-picker-DiZgo_HY.js",
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_check-Bf7e95Ie.js",
+      "_check-check-Cbz4-yVe.js",
+      "_calendar-clock-CHRWgfzN.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_send--hgRMV1s.js",
+      "_phone-DeHy2u2m.js",
+      "_shield-off-CQC2603h.js",
+      "_shield-check-BHBjfyrI.js",
+      "_bell-ring-BDe-mqEX.js",
+      "_clock-B-gCJdjm.js",
+      "_button-CZa-C19M.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/customers/form.tsx": {
-    "file": "assets/form-CzTplJSp.js",
+    "file": "assets/form-C9XD8BII.js",
     "name": "form",
     "src": "resources/js/pages/admin/customers/form.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/customers/index.tsx": {
-    "file": "assets/index-BSd6Ifez.js",
+    "file": "assets/index-CvMrsgQi.js",
     "name": "index",
     "src": "resources/js/pages/admin/customers/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_button-CSCGzLGR.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_bell-ring-DaliiEFL.js",
-      "_search-DPuB7qsx.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_button-CZa-C19M.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_bell-ring-BDe-mqEX.js",
+      "_search-Cj-5IWuW.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/customers/show.tsx": {
-    "file": "assets/show-D7bf7sMb.js",
+    "file": "assets/show-BpLo9ehE.js",
     "name": "show",
     "src": "resources/js/pages/admin/customers/show.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_new-booking-dialog-BBn4mwHn.js",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_pencil-BiuWIDdn.js",
-      "_trash-2-CXgfdH08.js",
-      "_calendar-days-DgttQMz1.js",
-      "_phone-BZVMjvzV.js",
-      "_shield-off-xBZcj9Ss.js",
-      "_shield-check-DqSzG6bx.js",
-      "_slot-picker-BlmXYZuB.js",
-      "_button-CSCGzLGR.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js"
+      "_new-booking-dialog-GPxyNmRW.js",
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_pencil-BJZF0DU1.js",
+      "_trash-2-rWm0soJM.js",
+      "_calendar-days-DGxYwanm.js",
+      "_phone-DeHy2u2m.js",
+      "_shield-off-CQC2603h.js",
+      "_shield-check-BHBjfyrI.js",
+      "_slot-picker-DiZgo_HY.js",
+      "_button-CZa-C19M.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/dashboard.tsx": {
-    "file": "assets/dashboard-bD77kgVy.js",
+    "file": "assets/dashboard-Dp8fx6fF.js",
     "name": "dashboard",
     "src": "resources/js/pages/admin/dashboard.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_app-layout-CJUeTYtb.js",
-      "_hourglass-DzWH0Los.js",
-      "_arrow-right-BvSanx4w.js",
-      "_calendar-clock-C-wBeGLK.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_check-check-jIdHFSXk.js",
-      "_sparkles-C4PfBRIY.js",
-      "_inbox-BBciU7ML.js",
-      "_clock-DHKJm-B0.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_app-layout-BBdJVDA4.js",
+      "_hourglass-DmChvVo9.js",
+      "_arrow-right-BYrntC6v.js",
+      "_calendar-clock-CHRWgfzN.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_check-check-Cbz4-yVe.js",
+      "_sparkles-NuAPYJrL.js",
+      "_inbox-DvDrsF98.js",
+      "_clock-B-gCJdjm.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/gallery/index.tsx": {
-    "file": "assets/index-BW3yrUE4.js",
+    "file": "assets/index-Byphja7j.js",
     "name": "index",
     "src": "resources/js/pages/admin/gallery/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_external-link-lMvtnVtK.js",
-      "_trash-2-CXgfdH08.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_external-link-B4TISHvM.js",
+      "_trash-2-rWm0soJM.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/promotions/index.tsx": {
-    "file": "assets/index-BUoaVfmj.js",
+    "file": "assets/index-BNMdrIaQ.js",
     "name": "index",
     "src": "resources/js/pages/admin/promotions/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_pencil-BiuWIDdn.js",
-      "_trash-2-CXgfdH08.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_pencil-BJZF0DU1.js",
+      "_trash-2-rWm0soJM.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/services/index.tsx": {
-    "file": "assets/index-H9BP5a2B.js",
+    "file": "assets/index-B40EkMdB.js",
     "name": "index",
     "src": "resources/js/pages/admin/services/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_pencil-BiuWIDdn.js",
-      "_trash-2-CXgfdH08.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_pencil-BJZF0DU1.js",
+      "_trash-2-rWm0soJM.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/settings/business.tsx": {
-    "file": "assets/business-BLbnR9nb.js",
+    "file": "assets/business-CposrViZ.js",
     "name": "business",
     "src": "resources/js/pages/admin/settings/business.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_trash-2-CXgfdH08.js",
-      "_index-Cyn_nMMC.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_trash-2-rWm0soJM.js",
+      "_index-BgR4DHqv.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/admin/whatsapp/index.tsx": {
-    "file": "assets/index-C7zYt2qd.js",
+    "file": "assets/index-CpQVykwr.js",
     "name": "index",
     "src": "resources/js/pages/admin/whatsapp/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-CJUeTYtb.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_button-CSCGzLGR.js",
-      "_play-DgzdVL7e.js",
-      "_send-B5vejiYr.js",
-      "_inbox-BBciU7ML.js",
-      "_external-link-lMvtnVtK.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_trash-2-CXgfdH08.js",
-      "_shield-check-DqSzG6bx.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_app-layout-BBdJVDA4.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_button-CZa-C19M.js",
+      "_play-D2qArULt.js",
+      "_send--hgRMV1s.js",
+      "_inbox-DvDrsF98.js",
+      "_external-link-B4TISHvM.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_trash-2-rWm0soJM.js",
+      "_shield-check-BHBjfyrI.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/auth/confirm-password.tsx": {
-    "file": "assets/confirm-password-76i8RAaz.js",
+    "file": "assets/confirm-password-DIQHjOtq.js",
     "name": "confirm-password",
     "src": "resources/js/pages/auth/confirm-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_auth-layout-DyZjdR3u.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_label-BNTsDNpZ.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_auth-layout-CioCs2_3.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/auth/forgot-password.tsx": {
-    "file": "assets/forgot-password-Bwquionr.js",
+    "file": "assets/forgot-password-DkNIjShb.js",
     "name": "forgot-password",
     "src": "resources/js/pages/auth/forgot-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_text-link-DquFVDSe.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_auth-layout-DyZjdR3u.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_label-BNTsDNpZ.js",
+      "_text-link-DaBNdh0b.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_auth-layout-CioCs2_3.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/auth/login.tsx": {
-    "file": "assets/login-DLg7GRLG.js",
+    "file": "assets/login-DchApxaK.js",
     "name": "login",
     "src": "resources/js/pages/auth/login.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_text-link-DquFVDSe.js",
-      "_button-CSCGzLGR.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_check-1ZAf_4Tb.js",
-      "_auth-layout-DyZjdR3u.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_label-BNTsDNpZ.js",
+      "_text-link-DaBNdh0b.js",
+      "_button-CZa-C19M.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_check-Bf7e95Ie.js",
+      "_auth-layout-CioCs2_3.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/auth/reset-password.tsx": {
-    "file": "assets/reset-password-BZxS7bbw.js",
+    "file": "assets/reset-password-DqZRDF2X.js",
     "name": "reset-password",
     "src": "resources/js/pages/auth/reset-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_auth-layout-DyZjdR3u.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_label-BNTsDNpZ.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_auth-layout-CioCs2_3.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/auth/verify-email.tsx": {
-    "file": "assets/verify-email-DdfhsanT.js",
+    "file": "assets/verify-email-CKSMMr55.js",
     "name": "verify-email",
     "src": "resources/js/pages/auth/verify-email.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_text-link-DquFVDSe.js",
-      "_button-CSCGzLGR.js",
-      "_auth-layout-DyZjdR3u.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_createLucideIcon-BPh4YSF5.js"
+      "_text-link-DaBNdh0b.js",
+      "_button-CZa-C19M.js",
+      "_auth-layout-CioCs2_3.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_createLucideIcon-DIFYZu9M.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/about.tsx": {
-    "file": "assets/about-DDFz-cdH.js",
+    "file": "assets/about-iv25CmZc.js",
     "name": "about",
     "src": "resources/js/pages/public/about.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_editorial-B8PrtZJJ.js",
-      "_visit-section-Ch7KzGLA.js",
-      "_public-layout-B_he1QiA.js",
-      "_arrow-right-BvSanx4w.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_phone-BZVMjvzV.js",
-      "_clock-DHKJm-B0.js",
-      "_sparkles-C4PfBRIY.js"
+      "_editorial-DZXZVXM-.js",
+      "_visit-section-D3kdfDAr.js",
+      "_public-layout-BRcgwnSm.js",
+      "_arrow-right-BYrntC6v.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_phone-DeHy2u2m.js",
+      "_clock-B-gCJdjm.js",
+      "_sparkles-NuAPYJrL.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/book.tsx": {
-    "file": "assets/book-Cj7U1xDr.js",
+    "file": "assets/book-CktCRs_6.js",
     "name": "book",
     "src": "resources/js/pages/public/book.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_loader-circle-BMHXOjB_.js",
-      "_arrow-right-BvSanx4w.js",
-      "_check-1ZAf_4Tb.js",
-      "_shield-check-DqSzG6bx.js",
-      "_chevron-left-D6PDFTfM.js",
-      "_clock-DHKJm-B0.js",
-      "_sparkles-C4PfBRIY.js",
-      "_calendar-days-DgttQMz1.js",
-      "_phone-BZVMjvzV.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_loader-circle-Dq7hL8EK.js",
+      "_arrow-right-BYrntC6v.js",
+      "_check-Bf7e95Ie.js",
+      "_shield-check-BHBjfyrI.js",
+      "_chevron-left-zn0JiE9B.js",
+      "_clock-B-gCJdjm.js",
+      "_sparkles-NuAPYJrL.js",
+      "_calendar-days-DGxYwanm.js",
+      "_phone-DeHy2u2m.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/booking-confirmed.tsx": {
-    "file": "assets/booking-confirmed-Bqd_Hxfu.js",
+    "file": "assets/booking-confirmed-Cag5MRpD.js",
     "name": "booking-confirmed",
     "src": "resources/js/pages/public/booking-confirmed.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_sparkles-C4PfBRIY.js",
-      "_hourglass-DzWH0Los.js",
-      "_copy-CRcDIUmv.js",
-      "_calendar-days-DgttQMz1.js",
-      "_clock-DHKJm-B0.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_phone-BZVMjvzV.js"
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_sparkles-NuAPYJrL.js",
+      "_hourglass-DmChvVo9.js",
+      "_copy-BNI6V8wb.js",
+      "_calendar-days-DGxYwanm.js",
+      "_clock-B-gCJdjm.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_phone-DeHy2u2m.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/contact.tsx": {
-    "file": "assets/contact-DO5vMLMz.js",
+    "file": "assets/contact-CIJ8p3Js.js",
     "name": "contact",
     "src": "resources/js/pages/public/contact.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_editorial-B8PrtZJJ.js",
-      "_visit-section-Ch7KzGLA.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_phone-BZVMjvzV.js",
-      "_arrow-up-right-DGwOOFVb.js",
-      "_clock-DHKJm-B0.js",
-      "_external-link-lMvtnVtK.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_sparkles-C4PfBRIY.js"
+      "_editorial-DZXZVXM-.js",
+      "_visit-section-D3kdfDAr.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_phone-DeHy2u2m.js",
+      "_arrow-up-right-CB-RotU9.js",
+      "_clock-B-gCJdjm.js",
+      "_external-link-B4TISHvM.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_sparkles-NuAPYJrL.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/gallery.tsx": {
-    "file": "assets/gallery-B631Wogw.js",
+    "file": "assets/gallery-LVLcr2jC.js",
     "name": "gallery",
     "src": "resources/js/pages/public/gallery.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_editorial-B8PrtZJJ.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_chevron-left-D6PDFTfM.js",
-      "_public-layout-B_he1QiA.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_phone-BZVMjvzV.js",
-      "_sparkles-C4PfBRIY.js"
+      "_editorial-DZXZVXM-.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_chevron-left-zn0JiE9B.js",
+      "_public-layout-BRcgwnSm.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_phone-DeHy2u2m.js",
+      "_sparkles-NuAPYJrL.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/home.tsx": {
-    "file": "assets/home-BkWpBJc9.js",
+    "file": "assets/home-CatydXjh.js",
     "name": "home",
     "src": "resources/js/pages/public/home.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_editorial-B8PrtZJJ.js",
-      "_visit-section-Ch7KzGLA.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_arrow-right-BvSanx4w.js",
-      "_arrow-up-right-DGwOOFVb.js",
-      "_check-1ZAf_4Tb.js",
-      "_play-DgzdVL7e.js",
-      "_check-check-jIdHFSXk.js",
-      "_phone-BZVMjvzV.js",
-      "_clock-DHKJm-B0.js",
-      "_sparkles-C4PfBRIY.js"
+      "_editorial-DZXZVXM-.js",
+      "_visit-section-D3kdfDAr.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_arrow-right-BYrntC6v.js",
+      "_arrow-up-right-CB-RotU9.js",
+      "_check-Bf7e95Ie.js",
+      "_play-D2qArULt.js",
+      "_check-check-Cbz4-yVe.js",
+      "_phone-DeHy2u2m.js",
+      "_clock-B-gCJdjm.js",
+      "_sparkles-NuAPYJrL.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/public/services.tsx": {
-    "file": "assets/services-owfx9rC2.js",
+    "file": "assets/services-CgHM9rRB.js",
     "name": "services",
     "src": "resources/js/pages/public/services.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_editorial-B8PrtZJJ.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_public-layout-B_he1QiA.js",
-      "_arrow-up-right-DGwOOFVb.js",
-      "_info-C_9yhmUE.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_phone-BZVMjvzV.js",
-      "_sparkles-C4PfBRIY.js"
+      "_editorial-DZXZVXM-.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_public-layout-BRcgwnSm.js",
+      "_arrow-up-right-CB-RotU9.js",
+      "_info-DT3cSQNj.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_phone-DeHy2u2m.js",
+      "_sparkles-NuAPYJrL.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/settings/appearance.tsx": {
-    "file": "assets/appearance-CHVrbplb.js",
+    "file": "assets/appearance-DggwfY46.js",
     "name": "appearance",
     "src": "resources/js/pages/settings/appearance.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_button-CSCGzLGR.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_layout-CjuokGpo.js",
-      "_app-layout-CJUeTYtb.js",
-      "_index-Cyn_nMMC.js",
-      "_input-BuU_Cp8a.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_button-CZa-C19M.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_layout-Dws8V1YC.js",
+      "_app-layout-BBdJVDA4.js",
+      "_index-BgR4DHqv.js",
+      "_input-bGqj4P-h.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/settings/password.tsx": {
-    "file": "assets/password-w9kaNKdJ.js",
+    "file": "assets/password-B4aK0pVT.js",
     "name": "password",
     "src": "resources/js/pages/settings/password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_app-layout-CJUeTYtb.js",
-      "_layout-CjuokGpo.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_transition-D8waEJKy.js",
-      "_index-Cyn_nMMC.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_label-BNTsDNpZ.js",
+      "_app-layout-BBdJVDA4.js",
+      "_layout-Dws8V1YC.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_transition-q46vYCSy.js",
+      "_index-BgR4DHqv.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   },
   "resources/js/pages/settings/profile.tsx": {
-    "file": "assets/profile-B82XxWcl.js",
+    "file": "assets/profile-xLgNh2DG.js",
     "name": "profile",
     "src": "resources/js/pages/settings/profile.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_label-BoEQYBaz.js",
-      "_button-CSCGzLGR.js",
-      "_input-BuU_Cp8a.js",
-      "_layout-CjuokGpo.js",
-      "_app-layout-CJUeTYtb.js",
-      "_transition-D8waEJKy.js",
-      "_index-Cyn_nMMC.js",
-      "_whatsapp-icon-v3CRLoJc.js",
-      "_createLucideIcon-BPh4YSF5.js",
-      "_info-C_9yhmUE.js",
-      "_check-1ZAf_4Tb.js",
-      "_copy-CRcDIUmv.js",
-      "_external-link-lMvtnVtK.js",
-      "_chevron-right-CCLl-wWh.js",
-      "_calendar-days-DgttQMz1.js"
+      "_label-BNTsDNpZ.js",
+      "_button-CZa-C19M.js",
+      "_input-bGqj4P-h.js",
+      "_layout-Dws8V1YC.js",
+      "_app-layout-BBdJVDA4.js",
+      "_transition-q46vYCSy.js",
+      "_index-BgR4DHqv.js",
+      "_whatsapp-icon-DtOzoaOz.js",
+      "_createLucideIcon-DIFYZu9M.js",
+      "_info-DT3cSQNj.js",
+      "_check-Bf7e95Ie.js",
+      "_copy-BNI6V8wb.js",
+      "_external-link-B4TISHvM.js",
+      "_chevron-right-DxJ7KmH1.js",
+      "_calendar-days-DGxYwanm.js"
+    ],
+    "css": [
+      "assets/app-B-4RaEzS.css"
+    ],
+    "assets": [
+      "assets/cinzel-latin-ext-500-normal-1Z8Q-7rh.woff2",
+      "assets/cinzel-latin-ext-500-normal-BxIh9iwm.woff",
+      "assets/cinzel-latin-500-normal-B-2dbOfA.woff2",
+      "assets/cinzel-latin-500-normal-DMNTwV-V.woff",
+      "assets/cinzel-latin-ext-600-normal-BEFdM_VE.woff2",
+      "assets/cinzel-latin-ext-600-normal-BY9Mq9iK.woff",
+      "assets/cinzel-latin-600-normal-Dd5YO2UX.woff2",
+      "assets/cinzel-latin-600-normal-CH_LB4su.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-Yta7XZ9C.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-normal-lsPpqi9g.woff",
+      "assets/cormorant-garamond-cyrillic-500-normal-CyAY5ZLS.woff2",
+      "assets/cormorant-garamond-cyrillic-500-normal-DkJXBcIH.woff",
+      "assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff",
+      "assets/cormorant-garamond-latin-ext-500-normal-CH1kM7og.woff2",
+      "assets/cormorant-garamond-latin-ext-500-normal-DYeaGGzO.woff",
+      "assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-ClXnudBg.woff2",
+      "assets/cormorant-garamond-cyrillic-ext-500-italic-DakTmaFY.woff",
+      "assets/cormorant-garamond-cyrillic-500-italic-DVnfXoMy.woff2",
+      "assets/cormorant-garamond-cyrillic-500-italic-C9gO-8KC.woff",
+      "assets/cormorant-garamond-vietnamese-500-italic-D3igDnAQ.woff2",
+      "assets/cormorant-garamond-vietnamese-500-italic-C-296ow0.woff",
+      "assets/cormorant-garamond-latin-ext-500-italic-CE7zdTnu.woff2",
+      "assets/cormorant-garamond-latin-ext-500-italic-CalKM9tT.woff",
+      "assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2",
+      "assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
     ]
   }
 }

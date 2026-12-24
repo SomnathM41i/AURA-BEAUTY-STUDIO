@@ -1,0 +1,259 @@
+@import '@fontsource/cinzel/500.css';
+@import '@fontsource/cinzel/600.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource-variable/jost/index.css';
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-animate';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --font-sans: 'Jost Variable', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Cinzel', 'Times New Roman', serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+
+    /* AURA brand palette, sampled from the salon's logo, promo artwork and interior */
+    --color-ivory: #fbf7f0;
+    --color-cream: #f5ede1;
+    --color-blush: #f4e4df;
+    --color-rose: #e8cdc5;
+    --color-gold: #b8893e;
+    --color-gold-deep: #8a672b;
+    --color-gold-light: #dcc28e;
+    --color-ink: #2b211c;
+    --color-cocoa: #5c4a3f;
+    --color-taupe: #786a60;
+    --color-teal: #2f6f66;
+    --color-mint: #dcebe6;
+    --color-line: #e7dccd;
+    --color-wood: #b5794a;
+
+    /* Dashboard chart series (validated: light surface, CVD-safe, fixed order) */
+    --color-series-booked: #00897b;
+    --color-series-completed: #c08a2e;
+    --color-series-lost: #9d4e9a;
+
+    --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    @keyframes rise {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+
+    --color-sidebar: var(--sidebar-background);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+    }
+}
+
+:root {
+    --background: #fbf7f0;
+    --foreground: #2b211c;
+    --card: #ffffff;
+    --card-foreground: #2b211c;
+    --popover: #ffffff;
+    --popover-foreground: #2b211c;
+    --primary: #2b211c;
+    --primary-foreground: #fbf7f0;
+    --secondary: #f5ede1;
+    --secondary-foreground: #2b211c;
+    --muted: #f3ece2;
+    --muted-foreground: #786a60;
+    --accent: #f4e4df;
+    --accent-foreground: #2b211c;
+    --destructive: #b3261e;
+    --destructive-foreground: #ffffff;
+    --border: #e7dccd;
+    --input: #ddd0bf;
+    --ring: #b8893e;
+    --chart-1: #00897b;
+    --chart-2: #c08a2e;
+    --chart-3: #9d4e9a;
+    --chart-4: #786a60;
+    --chart-5: #e8cdc5;
+    --radius: 0.75rem;
+    --sidebar-background: #fffdf9;
+    --sidebar-foreground: #5c4a3f;
+    --sidebar-primary: #2b211c;
+    --sidebar-primary-foreground: #fbf7f0;
+    --sidebar-accent: #f5ede1;
+    --sidebar-accent-foreground: #2b211c;
+    --sidebar-border: #eee4d6;
+    --sidebar-ring: #b8893e;
+}
+
+.dark {
+    --background: #1c1715;
+    --foreground: #f5ede1;
+    --card: #241d1a;
+    --card-foreground: #f5ede1;
+    --popover: #241d1a;
+    --popover-foreground: #f5ede1;
+    --primary: #dcc28e;
+    --primary-foreground: #1c1715;
+    --secondary: #2e2521;
+    --secondary-foreground: #f5ede1;
+    --muted: #2e2521;
+    --muted-foreground: #b3a497;
+    --accent: #3a2e29;
+    --accent-foreground: #f5ede1;
+    --destructive: #e5534b;
+    --destructive-foreground: #ffffff;
+    --border: #3a2e29;
+    --input: #3a2e29;
+    --ring: #dcc28e;
+    --chart-1: #3fb3a4;
+    --chart-2: #d9a653;
+    --chart-3: #c27bbf;
+    --chart-4: #b3a497;
+    --chart-5: #8a6f68;
+    --sidebar-background: #201a17;
+    --sidebar-foreground: #d8cbbd;
+    --sidebar-primary: #dcc28e;
+    --sidebar-primary-foreground: #1c1715;
+    --sidebar-accent: #2e2521;
+    --sidebar-accent-foreground: #f5ede1;
+    --sidebar-border: #3a2e29;
+    --sidebar-ring: #dcc28e;
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: 'kern', 'liga';
+    }
+
+    ::selection {
+        background: var(--color-gold-light);
+        color: var(--color-ink);
+    }
+}
+
+@layer components {
+    /* Small spaced capitals, as on the logo's "BEAUTY STUDIO" line */
+    .eyebrow {
+        @apply font-sans text-[0.7rem] font-medium tracking-[0.32em] uppercase text-gold-deep;
+    }
+
+    .display {
+        @apply font-display tracking-[0.06em] text-ink;
+    }
+
+    /* Arched frame echoing the salon's oval LED mirrors */
+    .arch {
+        border-radius: 999px 999px 1.25rem 1.25rem;
+        overflow: hidden;
+    }
+
+    .gold-rule {
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--color-gold) 20%, var(--color-gold) 80%, transparent);
+    }
+
+    /* Vertical slat motif from the salon's wood-and-gold feature wall */
+    .slats {
+        background-image: repeating-linear-gradient(90deg, transparent 0 22px, rgb(184 137 62 / 0.16) 22px 23px);
+    }
+
+    .btn-gold {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium tracking-wide text-ivory transition-all duration-300 hover:bg-gold-deep focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ivory focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/25 px-6 py-3 text-sm font-medium tracking-wide text-ink transition-all duration-300 hover:border-gold hover:text-gold-deep focus-visible:ring-2 focus-visible:ring-gold focus-visible:outline-none;
+    }
+
+    .btn-whatsapp {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#1f7a4d] px-6 py-3 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:bg-[#17603c] focus-visible:ring-2 focus-visible:ring-[#1f7a4d] focus-visible:ring-offset-2 focus-visible:outline-none;
+    }
+
+    .field {
+        @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-[0.95rem] text-ink placeholder:text-taupe/70 transition focus:border-gold focus:ring-2 focus:ring-gold/25 focus:outline-none;
+    }
+
+    .reveal {
+        animation: var(--animate-rise);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-33.333%); }
+}

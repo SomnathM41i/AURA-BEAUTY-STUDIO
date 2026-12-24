@@ -1,0 +1,35 @@
+# ---------------------------------------------------------------
+# Root .htaccess for shared hosting (Hostinger)
+#
+# The subdomain's document root is this project folder, but Laravel
+# must only be served from /public. This file:
+#   1. blocks direct access to hidden and sensitive files (.env, .git …)
+#   2. sends every request into /public, where Laravel's own
+#      public/.htaccess hands it to index.php
+#
+# If you can point the subdomain's document root straight at the
+# /public folder in hPanel, that is even better, and this file is
+# then only a safety net.
+# ---------------------------------------------------------------
+
+Options -Indexes -MultiViews
+
+# Never serve environment files, logs, lock files or config dumps
+<FilesMatch "^(\.env.*|composer\.(json|lock)|package(-lock)?\.json|artisan|phpunit\.xml|.*\.(log|sqlite|sql|md|yml|yaml|sh))$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block hidden files and folders (.env, .git, .github …),
+    # but allow /.well-known for SSL certificate validation
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+
+    # Block application folders that must never be public
+    RewriteRule ^(app|bootstrap|config|database|docs|resources|routes|storage|tests|vendor|node_modules)(/|$) - [F,L]
+
+    # Everything else is served from /public
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

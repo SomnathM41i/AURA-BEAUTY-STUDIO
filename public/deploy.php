@@ -366,10 +366,25 @@ function checks(array $env): array
     $dbFile = $db === '' ? path('database/database.sqlite') : ($db[0] === '/' ? $db : path($db));
 
     $pending = null;
-    if (($env['DB_CONNECTION'] ?? 'sqlite') === 'sqlite' && is_file($dbFile) && extension_loaded('pdo_sqlite')) {
-        try {
+    $dbError = null;
+    $driver = $env['DB_CONNECTION'] ?? 'sqlite';
+    $pdo = null;
+    try {
+        if ($driver === 'sqlite' && is_file($dbFile) && extension_loaded('pdo_sqlite')) {
             $pdo = new PDO('sqlite:'.$dbFile);
-            $ran = $pdo->query("SELECT name FROM sqlite_master WHERE type='table' AND name='migrations'")->fetchColumn()
+            $hasTable = (bool) $pdo->query("SELECT name FROM sqlite_master WHERE type='table' AND name='migrations'")->fetchColumn();
+        } elseif (in_array($driver, ['mysql', 'mariadb'], true) && extension_loaded('pdo_mysql')) {
+            $dsn = sprintf('mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4', $env['DB_HOST'] ?? '127.0.0.1', $env['DB_PORT'] ?? '3306', $env['DB_DATABASE'] ?? '');
+            $pdo = new PDO($dsn, $env['DB_USERNAME'] ?? '', $env['DB_PASSWORD'] ?? '', [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_TIMEOUT => 5]);
+            $hasTable = (bool) $pdo->query("SHOW TABLES LIKE 'migrations'")->fetchColumn();
+        }
+    } catch (Throwable $ex) {
+        $dbError = $ex instanceof PDOException ? 'Cannot connect: check DB_HOST, DB_DATABASE, DB_USERNAME and DB_PASSWORD in .env.' : 'Cannot read the database.';
+        $pdo = null;
+    }
+    if ($pdo) {
+        try {
+            $ran = $hasTable
                 ? array_column($pdo->query('SELECT migration FROM migrations')->fetchAll(PDO::FETCH_ASSOC), 'migration')
                 : [];
             $files = array_map(fn ($f) => basename($f, '.php'), glob(path('database/migrations/*.php')) ?: []);
@@ -393,7 +408,7 @@ function checks(array $env): array
         }
     }
 
-    $missingExt = array_values(array_filter(['pdo_sqlite', 'mbstring', 'openssl', 'fileinfo', 'tokenizer', 'xml', 'ctype', 'curl'], fn ($x) => ! extension_loaded($x)));
+    $missingExt = array_values(array_filter([in_array($env['DB_CONNECTION'] ?? 'sqlite', ['mysql', 'mariadb'], true) ? 'pdo_mysql' : 'pdo_sqlite', 'mbstring', 'openssl', 'fileinfo', 'tokenizer', 'xml', 'ctype', 'curl'], fn ($x) => ! extension_loaded($x)));
 
     return [
         ['PHP '.PHP_VERSION, version_compare(PHP_VERSION, '8.2.0', '>='), 'PHP 8.2 or newer is required. Change it in hPanel → Advanced → PHP Configuration.'],
@@ -407,6 +422,7 @@ function checks(array $env): array
         ['storage/ writable', $writable('storage') && $writable('storage/framework') && $writable('storage/logs'), 'Set storage/ permissions to 755 in File Manager.'],
         ['bootstrap/cache writable', $writable('bootstrap/cache'), 'Set bootstrap/cache permissions to 755.'],
         ['Database file', ($env['DB_CONNECTION'] ?? 'sqlite') !== 'sqlite' || is_file($dbFile), 'Run "Prepare environment".'],
+        ['Database connection', $dbError === null, (string) $dbError],
         ['Migrations up to date', $pending === 0, $pending === null ? 'Database not created or not readable yet.' : "{$pending} pending: run \"Run migrations\"."],
         ['Demo password changed', ($env['DEMO_ADMIN_PASSWORD'] ?? 'AuraDemo@2026') !== 'AuraDemo@2026', 'Set DEMO_ADMIN_PASSWORD in .env before seeding, or change the password after logging in.'],
         ['Can run Git/Composer here', can_run_processes(), 'proc_open is disabled: use Hostinger\'s Git deployment (it runs composer install) or SSH.'],
